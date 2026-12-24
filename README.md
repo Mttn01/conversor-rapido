@@ -52,3 +52,7 @@ O instalador aparece em `src-tauri\target\release\bundle\nsis`.
 ## Feito com
 
 [Tauri 2](https://tauri.app), Rust e TypeScript. A leitura de PDF usa o [PDFium](https://github.com/bblanchon/pdfium-binaries), com a licença incluída em `src-tauri/recursos`.
+
+## Licença
+
+[MIT](LICENSE): qualquer pessoa pode usar, copiar e modificar, mantendo o aviso de autoria. As bibliotecas de terceiros, como o PDFium, seguem as próprias licenças.
