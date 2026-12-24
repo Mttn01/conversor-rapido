@@ -4,6 +4,14 @@ Conversor de arquivos para Windows: Word, PDF, Markdown, HTML, Excel, CSV, JPG, 
 
 ![Tela inicial do Conversor](docs/tela-inicial.png)
 
+## Baixar
+
+**[Baixar o instalador para Windows](../../releases/latest/download/Conversor_1.0.0_x64-setup.exe)** (7 MB, 64 bits)
+
+Abra o arquivo baixado e siga as telas. O Windows pode avisar que o programa é desconhecido, porque ele não tem assinatura digital paga. Nesse caso, clique em **Mais informações** e em **Executar assim mesmo**.
+
+Testado no Windows 11. No Windows 10 pode ser preciso instalar o WebView2, da Microsoft.
+
 ## O que ele converte
 
 | De | Para |
@@ -30,9 +38,9 @@ O resultado fica na mesma pasta do original, que nunca é alterado nem substitu�
 - PDF escaneado não vira texto; o programa avisa.
 - Word para PDF usa o Microsoft Word, se estiver instalado. Sem ele, usa um conversor interno e o visual pode mudar.
 
-## Gerar o instalador
+## Para desenvolvedores
 
-Precisa de Windows 64 bits, [Node.js](https://nodejs.org), [Rust](https://rustup.rs) e Visual Studio Build Tools (C++).
+Quem só quer usar não precisa disto. Para gerar o instalador, precisa de Windows 64 bits, [Node.js](https://nodejs.org), [Rust](https://rustup.rs) e Visual Studio Build Tools (C++).
 
 ```powershell
 npm install
