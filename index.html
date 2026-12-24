@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Conversor</title>
+    <link rel="stylesheet" href="/src/estilo.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Conversor</h1>
+      <p>Tudo acontece neste computador.</p>
+      <button id="tema" class="discreto" type="button"></button>
+    </header>
+    <main>
+      <button id="soltar" type="button">
+        <strong>Solte seus arquivos aqui</strong>
+        <span id="soltar-dica">ou clique para escolher</span>
+      </button>
+      <p id="recado" role="status" hidden></p>
+      <label id="juntar-linha" hidden><input id="juntar" type="checkbox" checked /> <span id="juntar-texto"></span></label>
+      <ul id="fila" aria-label="Arquivos"></ul>
+    </main>
+    <footer id="rodape" hidden>
+      <button id="limpar" class="discreto" type="button">Limpar lista</button>
+      <span id="resumo" role="status"></span>
+      <button id="converter" class="principal" type="button">Converter</button>
+    </footer>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

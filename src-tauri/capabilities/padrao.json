@@ -1,0 +1,5 @@
+{
+  "identifier": "padrao",
+  "windows": ["principal", "motor"],
+  "permissions": ["core:event:default", "core:webview:default", "core:window:default"]
+}

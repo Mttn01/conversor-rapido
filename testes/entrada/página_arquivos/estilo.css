@@ -1,0 +1,4 @@
+@import url("css/base.css");
+body{font-family:Georgia,serif}
+.destaque{background:url(fundo.png);padding:14px}
+@media print{.menu{display:none}}

@@ -1,0 +1,14 @@
+node_modules/
+dist/
+src-tauri/target/
+src-tauri/gen/
+testes/saida/
+
+# Só neste computador: o instalador guarda caminhos locais dentro dele
+instalador/
+LEIA-ME.md
+PLANO.md
+RELATORIO.md
+.env*
+*.log
+.claude/

@@ -1,0 +1,23 @@
+@page { size: A4; margin: 20mm 19mm; }
+html { font: 11pt/1.5 "Segoe UI", sans-serif; color: #1c1c1c; }
+body { margin: 0; overflow-wrap: break-word; }
+h1, h2, h3, h4, h5, h6 { line-height: 1.25; margin: 1.3em 0 .45em; break-after: avoid; font-weight: 700; }
+h1 { font-size: 22pt; margin-top: 0; } h2 { font-size: 17pt; } h3 { font-size: 14pt; }
+h4 { font-size: 12.5pt; } h5, h6 { font-size: 11.75pt; }
+p { margin: 0 0 .75em; orphans: 2; widows: 2; }
+ul, ol { margin: 0 0 .75em; padding-left: 1.7em; }
+li { margin: .15em 0; } li > p { margin-bottom: .35em; }
+/* Marcador como letra, para o PDF guardar o "•" no texto. */
+ul { list-style-type: "•  "; } ul ul { list-style-type: "◦  "; }
+table { border-collapse: collapse; margin: .3em 0 1em; max-width: 100%; }
+th, td { border: .75pt solid #a6a6a6; padding: 4pt 7pt; vertical-align: top; text-align: left; }
+th { background: #e8edf3; } tr { break-inside: avoid; }
+[align="center"] { text-align: center; } [align="right"] { text-align: right; }
+img { max-width: 100%; max-height: 235mm; object-fit: contain; break-inside: avoid; }
+pre { background: #f4f4f4; padding: 8pt 10pt; border-radius: 3pt; white-space: pre-wrap; font-size: 9.5pt; line-height: 1.4; }
+code { font-family: Consolas, monospace; font-size: .92em; } :not(pre) > code { background: #f1f1f1; padding: 0 2pt; }
+pre code { font-size: 1em; }
+blockquote { margin: 0 0 .9em; padding: .1em 0 .1em 1em; border-left: 2.5pt solid #b9c3cd; color: #444; }
+hr { border: 0; border-top: 1pt solid #c4c4c4; margin: 1.4em 0; }
+a { color: #0a5f8a; }
+.footnotes { font-size: 9.5pt; border-top: .75pt solid #c4c4c4; margin-top: 2em; padding-top: .6em; }

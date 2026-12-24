@@ -1,0 +1,51 @@
+[package]
+name = "conversor"
+version = "1.0.0"
+edition = "2021"
+
+[lib]
+name = "conversor"
+crate-type = ["rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-dialog = "2"
+tauri-plugin-opener = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+comrak = { version = "1.4", default-features = false }
+docx-rs = { version = "0.4.22", default-features = false }
+htmd = "0.8"
+pdfium-render = "0.9"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "webp", "gif", "bmp", "tiff"] }
+encoding_rs = "0.8"
+webp = { version = "0.3", default-features = false }
+pdf-writer = "0.16"
+miniz_oxide = "0.8"
+calamine = "0.40"
+rust_xlsxwriter = "0.107"
+csv = "1.4"
+base64 = "0.22"
+regex = "1"
+percent-encoding = "2"
+zip = { version = "8.6", default-features = false, features = ["deflate"] }
+
+[target.'cfg(windows)'.dependencies]
+webview2-com = "0.39"
+windows = { version = "0.62", features = ["Win32_Foundation", "Win32_System_Registry", "Win32_Globalization"] }
+
+[profile.dev]
+opt-level = 1
+debug = "line-tables-only"
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+strip = true
+
+[features]
+custom-protocol = ["tauri/custom-protocol"]
